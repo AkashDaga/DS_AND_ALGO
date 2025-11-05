@@ -1,31 +1,19 @@
-You are given an integer n. You need to check if the number is a perfect number or not. Return true if it is a perfect number, otherwise, return false.
+You are given an integer n. You need to check if the number is prime or not. Return true if it is a prime number, otherwise return false.
 
 
 
-A perfect number is a number whose proper divisors (excluding the number itself) add up to the number itself.
+A prime number is a number which has no divisors except 1 and itself.
 
 
 Examples:
-Input: n = 6
+Input: n = 5
 
 Output: true
 
-Explanation: Proper divisors of 6 are 1, 2, 3.
+Explanation: The only divisors of 5 are 1 and 5 , So the number 5 is prime.
 
-1 + 2 + 3 = 6.
-
-Input: n = 4
+Input: n = 8
 
 Output: false
 
-Explanation: Proper divisors of 4 are 1, 2.
-
-1 + 2 = 3.
-
-Input: n = 28
-
-Output:
-true
-
-Constraints:
-1 <= n <= 5000
+Explanation: The divisors of 8 are 1, 2, 4, 8, thus it is not a prime number.
